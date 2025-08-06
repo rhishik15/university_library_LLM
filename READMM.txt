@@ -1,0 +1,23 @@
+# 📚 University Library LLM Assistant (Offline)
+
+## 🔍 Overview
+An offline AI assistant that reads university books (PDFs), answers questions, recommends books, solves math, and becomes the smartest librarian on campus.
+
+## 🔧 Features
+- Offline PDF text extraction
+- Vector search + RAG answering
+- SymPy-based math solver
+- Book recommendations by topic
+- Multidisciplinary knowledge
+
+## 🧠 Powered By
+- Sentence Transformers
+- FAISS
+- SymPy
+- Local LLMs (Mistral, Phi-3, etc.)
+
+## 📦 Folder Structure
+- `data/raw_pdfs`: Drop original PDFs here.
+- `data/processed_texts`: Clean text from PDFs.
+- `data/embeddings`: Chunked + embedded JSONs.
+- `data/vector_store`: FAISS index storage (optional persistence).
